@@ -1,0 +1,265 @@
+# ==============================================================================
+# Git Ignore Rules for XAI-IDS (Explainable AI Intrusion Detection System)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Python Environment & Cache
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Testing & Code Quality Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+
+# ------------------------------------------------------------------------------
+# 2. Machine Learning / AI Models & Binary Weights
+# ------------------------------------------------------------------------------
+# Binary Model Weight Files
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.onnx
+*.pb
+*.tflite
+*.joblib
+*.pkl
+*.pickle
+*.bin
+*.safetensors
+*.pth.tar
+*.xgb
+*.lgb
+
+# Directory rules: Keep directory structure with .gitkeep / README.md
+models/*
+!models/.gitkeep
+!models/README.md
+
+base_paper_models/saved_models/*
+!base_paper_models/saved_models/.gitkeep
+!base_paper_models/saved_models/README.md
+
+checkpoints/*
+!checkpoints/.gitkeep
+!checkpoints/README.md
+
+saved_models/*
+!saved_models/.gitkeep
+!saved_models/README.md
+
+# ML Framework Cache & Experiment Logs
+.cache/
+.huggingface/
+hf_cache/
+.torch/
+torch_cache/
+.tf_cache/
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+runs/
+
+# ------------------------------------------------------------------------------
+# 3. Datasets & Data Files
+# ------------------------------------------------------------------------------
+# Ignore dataset contents while retaining folder structure
+dataset/*
+!dataset/.gitkeep
+!dataset/README.md
+
+data/*
+!data/.gitkeep
+!data/README.md
+
+datasets/*
+!datasets/.gitkeep
+!datasets/README.md
+
+# Large Data & Network Capture Files
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.feather
+*.pcap
+*.pcapng
+*.dmp
+
+# Archives & Compressed Files
+*.zip
+*.tar
+*.gz
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.bz2
+
+# ------------------------------------------------------------------------------
+# 4. Jupyter Notebooks
+# ------------------------------------------------------------------------------
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+*.ipynb_checkpoints
+
+# ------------------------------------------------------------------------------
+# 5. Results & Generated Evaluation Outputs
+# ------------------------------------------------------------------------------
+# Generated figures & metrics in results directory
+results/confusion_matrices/*
+!results/confusion_matrices/.gitkeep
+results/lime_plots/*
+!results/lime_plots/.gitkeep
+results/roc_curves/*
+!results/roc_curves/.gitkeep
+results/shap_plots/*
+!results/shap_plots/.gitkeep
+
+# Outputs & Export directories
+outputs/*
+!outputs/.gitkeep
+predictions/*
+!predictions/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# ------------------------------------------------------------------------------
+# 6. Figures & Paper Source Files (Keep Paper Images Tracked)
+# ------------------------------------------------------------------------------
+!figures/*.png
+!figures/*.jpg
+!figures/*.jpeg
+!figures/*.pdf
+!figures/*.svg
+!paper/**/*.png
+!paper/**/*.pdf
+!paper/**/*.svg
+
+# ------------------------------------------------------------------------------
+# 7. LaTeX Build Artifacts (IEEE Paper & Thesis Writing)
+# ------------------------------------------------------------------------------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.glg
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.ist
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+*.dvi
+
+# ------------------------------------------------------------------------------
+# 8. Web App / Node.js
+# ------------------------------------------------------------------------------
+web_app/node_modules/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.next/
+.nuxt/
+
+# ------------------------------------------------------------------------------
+# 9. Environment Variables & Secrets
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.crt
+sec-*.json
+credentials.json
+
+# ------------------------------------------------------------------------------
+# 10. Editors & Operating System Files
+# ------------------------------------------------------------------------------
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSSharedFileList
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory

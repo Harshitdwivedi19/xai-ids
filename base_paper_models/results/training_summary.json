@@ -1,0 +1,22 @@
+{
+    "Decision Tree": {
+        "train_time_sec": 8.9806,
+        "model_path": "C:\\Users\\dhars\\OneDrive\\Desktop\\xai-ids\\base_paper_models\\saved_models\\base_decision_tree_model.joblib"
+    },
+    "Random Forest": {
+        "train_time_sec": 23.0289,
+        "model_path": "C:\\Users\\dhars\\OneDrive\\Desktop\\xai-ids\\base_paper_models\\saved_models\\base_random_forest_model.joblib"
+    },
+    "Logistic Regression": {
+        "train_time_sec": 5.1285,
+        "model_path": "C:\\Users\\dhars\\OneDrive\\Desktop\\xai-ids\\base_paper_models\\saved_models\\base_logistic_regression_model.joblib"
+    },
+    "Multi-Layer Perceptron": {
+        "train_time_sec": 1785.2457,
+        "model_path": "C:\\Users\\dhars\\OneDrive\\Desktop\\xai-ids\\base_paper_models\\saved_models\\base_multi-layer_perceptron_model.joblib"
+    },
+    "XGBoost": {
+        "train_time_sec": 3.1091,
+        "model_path": "C:\\Users\\dhars\\OneDrive\\Desktop\\xai-ids\\base_paper_models\\saved_models\\base_xgboost_model.joblib"
+    }
+}

@@ -205,6 +205,18 @@ exports/*
 *.bcf
 *.run.xml
 *.dvi
+*.tex
+*.bib
+*.cls
+*.bst
+
+# Paper, Thesis & Academic Templates
+paper/
+IEEE-conference-template-062824/
+IEEEtranBST2/
+base_paper_models/
+findings_summary.txt
+thesis.md
 
 # ------------------------------------------------------------------------------
 # 8. Web App / Node.js
